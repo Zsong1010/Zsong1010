@@ -14,9 +14,9 @@
 <p align="center">
   <a href="#about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-about-dark.svg"><img src="./assets/nav-about-light.svg" alt="ABOUT" width="106" height="32"></picture></a>
   <a href="#publications"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-publications-dark.svg"><img src="./assets/nav-publications-light.svg" alt="PAPERS" width="106" height="32"></picture></a>
+  <a href="#academic-service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-service-dark.svg"><img src="./assets/nav-service-light.svg" alt="SERVICE" width="106" height="32"></picture></a>
   <a href="#national-research-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-projects-dark.svg"><img src="./assets/nav-projects-light.svg" alt="PROJECTS" width="106" height="32"></picture></a>
   <a href="#honors--awards"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-awards-dark.svg"><img src="./assets/nav-awards-light.svg" alt="AWARDS" width="106" height="32"></picture></a>
-  <a href="#academic-service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-service-dark.svg"><img src="./assets/nav-service-light.svg" alt="SERVICE" width="106" height="32"></picture></a>
   <a href="#featured-profiles--news"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-news-dark.svg"><img src="./assets/nav-news-light.svg" alt="NEWS" width="106" height="32"></picture></a>
 </p>
 
@@ -79,6 +79,8 @@ My research connects **data agents**, **data mining**, and **evolutionary comput
 
 My name is shown in **bold**. **†** denotes **advisor first author, student second author (导师一作、学生二作)**. Author order follows the published papers.
 
+<sub>Venue labels use the current CCF recommended directory and the 2025 CAS upgraded large-category edition (latest published edition). They describe the venue, not an individual paper. AAAI is a conference, so a CAS journal zone does not apply; “CCF not listed” means no CCF rank is assigned.</sub>
+
 
 ### 2026
 
@@ -86,41 +88,48 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 1. <img src="./assets/venue-aaai.svg" alt="AAAI" height="22"> **[Incomplete Multi-View Unsupervised Federated Feature Selection via Cooperative Particle Swarm Optimization and Tensor-Aligned Learning](https://doi.org/10.1609/aaai.v40i33.40005)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Jun Shen, Ting Cai, Mingwei Wang, Jixin Zhang.  
    *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 40(33): 27827–27835, 2026.  
+   <sub>CCF A · conference (CAS journal zone: not applicable)</sub>  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 2. <img src="./assets/venue-neurocomputing.svg" alt="Neurocomputing" height="22"> **[Federated multi-label feature selection via hybrid breeding optimization algorithm with manifold regularization and sparse constraints](https://doi.org/10.1016/j.neucom.2026.134018)**  
    **Songsong Zhang**, Zhiwei Ye, Ting Cai, Jun Shen, Wen Zhou, Qiyi He, Jixin Zhang, Mengya Lei.  
    *Neurocomputing*, 696: 134018, 2026.  
+   <sub>CCF C · CAS 2025: Zone 2</sub>  
    **First author.**
 
 
 3. <img src="./assets/venue-pattern-recognition.svg" alt="Pattern Recognition" height="22"> **[A cooperative hybrid breeding swarm intelligence algorithm for feature selection](https://doi.org/10.1016/j.patcog.2025.111901)**  
    Mengqing Mei, **Songsong Zhang** †, Zhiwei Ye, Mingwei Wang, Wen Zhou, Jia Yang, Jixin Zhang, Lingyu Yan, Jun Shen.  
    *Pattern Recognition*, 169: 111901, 2026.  
+   <sub>CCF B · CAS 2025: Zone 1, Top</sub>  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 4. <img src="./assets/venue-cmc.svg" alt="CMC" height="22"> **[Federated Multi-Label Feature Selection via Dual-Layer Hybrid Breeding Cooperative Particle Swarm Optimization with Manifold and Sparsity Regularization](https://doi.org/10.32604/cmc.2025.068044)**  
    **Songsong Zhang**, Huazhong Jin, Zhiwei Ye, Jia Yang, Jixin Zhang, Dongfang Wu, Xiao Zheng, Dingfeng Song.  
    *Computers, Materials & Continua*, 86(1): 1–19, 2026.  
+   <sub>CCF not listed · CAS 2025: Zone 4</sub>  
    **First author.**
 
 
 5. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Federated multi-label text feature selection via manifold-aware sparse modeling and cooperative grey wolf optimization](https://doi.org/10.1038/s41598-026-46223-4)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**, Kaiqi Wang.  
    *Scientific Reports*, 16(1): 11680, 2026.  
+   <sub>CCF not listed · CAS 2025: Zone 3</sub>  
    **Co-corresponding author.**
 
 
 6. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Unsupervised Text Feature Selection for Clustering via a Hybrid Breeding Cooperative Whale Optimization Algorithm](https://doi.org/10.3390/a19010044)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**.  
-   *Algorithms*, 19(1): 44, 2026.
+   *Algorithms*, 19(1): 44, 2026.  
+   <sub>CCF not listed · CAS 2025: Zone 4</sub>
 
 
 7. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Federated Multi-Label Feature Selection via Anchor-Guided Frequency-Domain Optimization Algorithm](https://doi.org/10.3390/a19100828)**  
    Yuxue Hu, Yawen Yan, Li Zhao, Zhiwei Ye, Zhuo Luo, **Songsong Zhang**, Ting Cai.  
-   *Algorithms*, 19(10): 828, 2026.
+   *Algorithms*, 19(10): 828, 2026.  
+   <sub>CCF not listed · CAS 2025: Zone 4</sub>
 
 
 ### 2025
@@ -129,12 +138,14 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 8. <img src="./assets/venue-kbs.svg" alt="Knowledge-Based Systems" height="22"> **[HBOFFS: Hybrid breeding optimization algorithm inspired federated feature selection for intrusion detection in IIoT](https://doi.org/10.1016/j.knosys.2025.114419)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Ting Cai, Mingwu Zhang, Mingwei Wang, Jixin Zhang, Mengya Lei.  
    *Knowledge-Based Systems*, 329: 114419, 2025.  
+   <sub>CCF C · CAS 2025: Zone 1, Top</sub>  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 9. <img src="./assets/venue-biomimetics.svg" alt="Biomimetics" height="22"> **[A Bio-Inspired Adaptive Probability IVYPSO Algorithm with Adaptive Strategy for Backpropagation Neural Network Optimization in Predicting High-Performance Concrete Strength](https://doi.org/10.3390/biomimetics10080515)**  
    Kaifan Zhang, Xiangyu Li, **Songsong Zhang**, Shuo Zhang.  
-   *Biomimetics*, 10(8): 515, 2025.
+   *Biomimetics*, 10(8): 515, 2025.  
+   <sub>CCF not listed · CAS 2025: Zone 3</sub>
 
 
 ### 2024
@@ -143,13 +154,44 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 10. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Cooperative metaheuristic algorithm for global optimization and engineering problems inspired by heterosis theory](https://doi.org/10.1038/s41598-024-78761-0)**  
    Ting Cai, **Songsong Zhang** †, Zhiwei Ye, Wen Zhou, Mingwei Wang, Qiyi He, Ziyuan Chen, Wanfang Bai.  
    *Scientific Reports*, 14(1): 28876, 2024.  
+   <sub>CCF not listed · CAS 2025: Zone 3</sub>  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 11. <img src="./assets/venue-bspc.svg" alt="BSPC" height="22"> **[High-accuracy and high-throughput reactive lymphocyte identification using lightweight neural networks](https://doi.org/10.1016/j.bspc.2024.106722)**  
    Liye Mei, Shuangtong Jin, Tingting Huang, Haorang Peng, Wenqi Zha, Jing He, **Songsong Zhang**, Chuan Xu, Wei Yang, Hui Shen, Cheng Lei, Bei Xiong.  
-   *Biomedical Signal Processing and Control*, 97: 106722, 2024.
+   *Biomedical Signal Processing and Control*, 97: 106722, 2024.  
+   <sub>CCF not listed · CAS 2025: Zone 2</sub>
 
+
+## Academic Service
+
+### Conferences
+
+| Conference | Role |
+| :--- | :--- |
+| **AAAI 2027** | **Program Committee Member and Reviewer** |
+| **CPNCS 2026** | **Area Chair** |
+
+### Journal Peer Review
+
+I have reviewed for:
+
+- **IEEE Journal on Selected Areas in Communications (IEEE JSAC)**
+- **Scientific Reports**
+- **Neurocomputing**
+- **Engineering Applications of Artificial Intelligence**
+- **International Journal of Machine Learning and Cybernetics**
+- **Journal of Intelligent & Robotic Systems**
+- **BMC Bioinformatics**
+- **Cluster Computing**
+- **Discover Applied Sciences**
+- **Discover Artificial Intelligence**
+- **Bioengineering**
+
+I am also currently reviewing for **Knowledge and Information Systems**.
+
+I am committed to providing rigorous, constructive, and timely reviews, with attention to methodological soundness, experimental validation, clarity of presentation, and research integrity.
 
 ## National Research Projects
 
@@ -201,7 +243,6 @@ I participated in **two projects funded by the National Natural Science Foundati
 | **2024** | **National Third Prize · 国家级三等奖** | 21st China Postgraduate Mathematical Contest in Modeling, “Huawei Cup” (“华为杯”第二十一届中国研究生数学建模竞赛); team member |
 | **2024** | **Provincial Silver Award · 湖北省银奖** | 13th Hubei “Challenge Cup” College Student Entrepreneurship Plan Competition (第十三届“挑战杯”湖北省大学生创业计划竞赛); team member |
 | 2024 | **University Third Prize · 校级三等奖** | 10th National College Student Statistical Modeling Competition, HBUT selection round, Graduate Division (全国大学生统计建模大赛校赛研究生组) |
-| During master's study | **Third Place · 第三名** | School basketball tournament, HBUT (学院篮球比赛); team award |
 
 ### Student Leadership & Service Recognition
 
@@ -209,35 +250,6 @@ I participated in **two projects funded by the National Natural Science Foundati
 | :--- | :--- |
 | 2023; 2024 | **Outstanding Student Party Member**, college student Party branch — 学院学生党支部优秀党员 |
 | 2021 | **Outstanding Student Leader**, HBUT — 湖北工业大学优秀学生干部 (undergraduate period; certificate issued in 2022) |
-
-## Academic Service
-
-### Conferences
-
-| Conference | Role |
-| :--- | :--- |
-| **AAAI 2027** | **Program Committee Member and Reviewer** |
-| **CPNCS 2026** | **Area Chair** |
-
-### Journal Peer Review
-
-I have reviewed for:
-
-- **IEEE Journal on Selected Areas in Communications (IEEE JSAC)**
-- **Scientific Reports**
-- **Neurocomputing**
-- **Engineering Applications of Artificial Intelligence**
-- **International Journal of Machine Learning and Cybernetics**
-- **Journal of Intelligent & Robotic Systems**
-- **BMC Bioinformatics**
-- **Cluster Computing**
-- **Discover Applied Sciences**
-- **Discover Artificial Intelligence**
-- **Bioengineering**
-
-I am also currently reviewing for **Knowledge and Information Systems**.
-
-I am committed to providing rigorous, constructive, and timely reviews, with attention to methodological soundness, experimental validation, clarity of presentation, and research integrity.
 
 ## Leadership & Community
 
@@ -260,3 +272,4 @@ I am committed to providing rigorous, constructive, and timely reviews, with att
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" alt="Optimize, collaborate, discover" width="100%"></picture></p>
 
 <p align="center"><sub>Research interests: Data agents · Data mining · Multi-view and multi-label feature selection · Federated learning · Evolutionary computation<br>Last updated: December 4, 2026</sub></p>
+
