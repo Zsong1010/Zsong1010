@@ -1,30 +1,30 @@
 <p align="center">
-  <img src="./assets/research-banner.svg?v=2" alt="Data Agents and Evolutionary Computation: connecting feature selection, federated learning, and data mining for intelligent discovery across distributed environments. Songsong Zhang, Wuhan University." width="100%">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/research-banner-static.svg?v=3"><img src="./assets/research-banner.svg?v=3" alt="Data Agents and Evolutionary Computation: connecting feature selection, federated learning, and data mining for intelligent discovery across distributed environments. Songsong Zhang, Wuhan University." width="100%"></picture>
 </p>
 
 <h1 align="center">Songsong Zhang · 张松松</h1>
 <p align="center"><strong>Ph.D. Student, Wuhan University</strong><br>School of Computer Science · Wuhan, China</p>
 
 <p align="center">
-  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><img src="./assets/scholar.svg" alt="Google Scholar" height="30"></a>
-  <a href="https://orcid.org/0009-0008-3203-878X"><img src="./assets/orcid.svg" alt="ORCID" height="30"></a>
-  <a href="https://github.com/Zsong1010"><img src="./assets/github.svg" alt="GitHub" height="30"></a>
+  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><img src="./assets/scholar.svg?v=3" alt="Google Scholar" height="30"></a>
+  <a href="https://orcid.org/0009-0008-3203-878X"><img src="./assets/orcid.svg?v=3" alt="ORCID" height="30"></a>
+  <a href="https://github.com/Zsong1010"><img src="./assets/github.svg?v=3" alt="GitHub" height="30"></a>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> ·
-  <a href="#publications">Publications</a> ·
-  <a href="#national-research-projects">Projects</a> ·
-  <a href="#honors--awards">Awards</a> ·
-  <a href="#academic-service">Service</a> ·
-  <a href="#featured-profiles--news">News</a>
+  <a href="#about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-about-dark.svg"><img src="./assets/nav-about-light.svg" alt="ABOUT" width="106" height="32"></picture></a>
+  <a href="#publications"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-publications-dark.svg"><img src="./assets/nav-publications-light.svg" alt="PAPERS" width="106" height="32"></picture></a>
+  <a href="#national-research-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-projects-dark.svg"><img src="./assets/nav-projects-light.svg" alt="PROJECTS" width="106" height="32"></picture></a>
+  <a href="#honors--awards"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-awards-dark.svg"><img src="./assets/nav-awards-light.svg" alt="AWARDS" width="106" height="32"></picture></a>
+  <a href="#academic-service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-service-dark.svg"><img src="./assets/nav-service-light.svg" alt="SERVICE" width="106" height="32"></picture></a>
+  <a href="#featured-profiles--news"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-news-dark.svg"><img src="./assets/nav-news-light.svg" alt="NEWS" width="106" height="32"></picture></a>
 </p>
 
 <p align="center">
-  <a href="#publications"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/publications-dark.svg"><img src="./assets/publications-light.svg" alt="11 PUBLICATIONS" width="156" height="88"></picture></a>
-  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/citations-dark.svg"><img src="./assets/citations-light.svg" alt="119 SCHOLAR CITATIONS" width="156" height="88"></picture></a>
-  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-index-dark.svg"><img src="./assets/h-index-light.svg" alt="5 H-INDEX" width="156" height="88"></picture></a>
-  <a href="#national-research-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nsfc-dark.svg"><img src="./assets/nsfc-light.svg" alt="2 NSFC PROJECTS" width="156" height="88"></picture></a>
+  <a href="#publications"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/publications-dark.svg?v=3"><img src="./assets/publications-light.svg?v=3" alt="11 PUBLICATIONS" width="156" height="96"></picture></a>
+  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/citations-dark.svg?v=3"><img src="./assets/citations-light.svg?v=3" alt="119 SCHOLAR CITATIONS" width="156" height="96"></picture></a>
+  <a href="https://scholar.google.com/citations?user=JfXmrPoAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-index-dark.svg?v=3"><img src="./assets/h-index-light.svg?v=3" alt="5 H-INDEX" width="156" height="96"></picture></a>
+  <a href="#national-research-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nsfc-dark.svg?v=3"><img src="./assets/nsfc-light.svg?v=3" alt="2 NSFC PROJECTS" width="156" height="96"></picture></a>
 </p>
 <p align="center"><sub>Google Scholar metrics retrieved on December 4, 2026. NSFC projects listed below reflect my participation.</sub></p>
 
@@ -45,6 +45,13 @@ My research connects **data agents**, **data mining**, and **evolutionary comput
 
 <br clear="all">
 
+<p align="center">
+  <a href="https://doi.org/10.1609/aaai.v40i33.40005"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pillar-optimize-dark.svg"><img src="./assets/pillar-optimize-light.svg" alt="Evolutionary computation for informative feature selection" width="280" height="178"></picture></a>
+  <a href="https://github.com/Zsong1010/IMUFFS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pillar-collaborate-dark.svg"><img src="./assets/pillar-collaborate-light.svg" alt="Federated learning with multi-view and multi-label data" width="280" height="178"></picture></a>
+  <a href="https://github.com/Zsong1010/CollabSQL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pillar-reason-dark.svg"><img src="./assets/pillar-reason-light.svg" alt="Data agents for coordinated database access and collaborative Text-to-SQL" width="280" height="178"></picture></a>
+</p>
+
+
 ### Education
 
 | Period | Degree / Position | Institution |
@@ -57,17 +64,14 @@ My research connects **data agents**, **data mining**, and **evolutionary comput
 
 **IMUFFS** and **CollabSQL** connect my research on **selecting informative features** with my interest in **coordinating data access and analysis**. IMUFFS studies evolutionary feature selection under federated learning; CollabSQL explores collaborative querying through data agents. Both address intelligent analysis of distributed data.
 
-### [IMUFFS](https://github.com/Zsong1010/IMUFFS) — AAAI 2026
+<p align="center">
+  <a href="https://github.com/Zsong1010/IMUFFS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-imuffs-dark.svg"><img src="./assets/project-imuffs-light.svg" alt="IMUFFS — AAAI 2026: multi-view feature selection with federated evolutionary learning" width="384" height="173"></picture></a>
+  <a href="https://github.com/Zsong1010/CollabSQL"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-collabsql-dark.svg"><img src="./assets/project-collabsql-light.svg" alt="CollabSQL: collaborative Text-to-SQL for autonomous distributed databases" width="384" height="173"></picture></a>
+</p>
 
-Incomplete multi-view unsupervised federated feature selection through cooperative particle swarm optimization and tensor-aligned learning.  
-**Keywords:** multi-view learning, feature selection, federated learning, evolutionary optimization.  
-[Paper](https://doi.org/10.1609/aaai.v40i33.40005) · [Repository](https://github.com/Zsong1010/IMUFFS)
+**IMUFFS · AAAI 2026:** incomplete multi-view unsupervised federated feature selection through cooperative particle swarm optimization and tensor-aligned learning. [Paper](https://doi.org/10.1609/aaai.v40i33.40005) · [Code](https://github.com/Zsong1010/IMUFFS)
 
-### [CollabSQL](https://github.com/Zsong1010/CollabSQL) — Data Agents & Text-to-SQL
-
-A collaborative Text-to-SQL framework for autonomous distributed databases, combining data agents with reusable policy learning.  
-**Keywords:** data agents, distributed databases, Text-to-SQL, policy learning.  
-[Repository](https://github.com/Zsong1010/CollabSQL)
+**CollabSQL:** collaborative Text-to-SQL for autonomous distributed databases, combining data agents with reusable policy learning. [Code](https://github.com/Zsong1010/CollabSQL)
 
 ## Publications
 
@@ -79,42 +83,42 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 ### 2026
 
 
-1. **[Incomplete Multi-View Unsupervised Federated Feature Selection via Cooperative Particle Swarm Optimization and Tensor-Aligned Learning](https://doi.org/10.1609/aaai.v40i33.40005)**  
+1. <img src="./assets/venue-aaai.svg" alt="AAAI" height="22"> **[Incomplete Multi-View Unsupervised Federated Feature Selection via Cooperative Particle Swarm Optimization and Tensor-Aligned Learning](https://doi.org/10.1609/aaai.v40i33.40005)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Jun Shen, Ting Cai, Mingwei Wang, Jixin Zhang.  
    *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 40(33): 27827–27835, 2026.  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
-2. **[Federated multi-label feature selection via hybrid breeding optimization algorithm with manifold regularization and sparse constraints](https://doi.org/10.1016/j.neucom.2026.134018)**  
+2. <img src="./assets/venue-neurocomputing.svg" alt="Neurocomputing" height="22"> **[Federated multi-label feature selection via hybrid breeding optimization algorithm with manifold regularization and sparse constraints](https://doi.org/10.1016/j.neucom.2026.134018)**  
    **Songsong Zhang**, Zhiwei Ye, Ting Cai, Jun Shen, Wen Zhou, Qiyi He, Jixin Zhang, Mengya Lei.  
    *Neurocomputing*, 696: 134018, 2026.  
    **First author.**
 
 
-3. **[A cooperative hybrid breeding swarm intelligence algorithm for feature selection](https://doi.org/10.1016/j.patcog.2025.111901)**  
+3. <img src="./assets/venue-pattern-recognition.svg" alt="Pattern Recognition" height="22"> **[A cooperative hybrid breeding swarm intelligence algorithm for feature selection](https://doi.org/10.1016/j.patcog.2025.111901)**  
    Mengqing Mei, **Songsong Zhang** †, Zhiwei Ye, Mingwei Wang, Wen Zhou, Jia Yang, Jixin Zhang, Lingyu Yan, Jun Shen.  
    *Pattern Recognition*, 169: 111901, 2026.  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
-4. **[Federated Multi-Label Feature Selection via Dual-Layer Hybrid Breeding Cooperative Particle Swarm Optimization with Manifold and Sparsity Regularization](https://doi.org/10.32604/cmc.2025.068044)**  
+4. <img src="./assets/venue-cmc.svg" alt="CMC" height="22"> **[Federated Multi-Label Feature Selection via Dual-Layer Hybrid Breeding Cooperative Particle Swarm Optimization with Manifold and Sparsity Regularization](https://doi.org/10.32604/cmc.2025.068044)**  
    **Songsong Zhang**, Huazhong Jin, Zhiwei Ye, Jia Yang, Jixin Zhang, Dongfang Wu, Xiao Zheng, Dingfeng Song.  
    *Computers, Materials & Continua*, 86(1): 1–19, 2026.  
    **First author.**
 
 
-5. **[Federated multi-label text feature selection via manifold-aware sparse modeling and cooperative grey wolf optimization](https://doi.org/10.1038/s41598-026-46223-4)**  
+5. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Federated multi-label text feature selection via manifold-aware sparse modeling and cooperative grey wolf optimization](https://doi.org/10.1038/s41598-026-46223-4)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**, Kaiqi Wang.  
    *Scientific Reports*, 16(1): 11680, 2026.  
    **Co-corresponding author.**
 
 
-6. **[Unsupervised Text Feature Selection for Clustering via a Hybrid Breeding Cooperative Whale Optimization Algorithm](https://doi.org/10.3390/a19010044)**  
+6. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Unsupervised Text Feature Selection for Clustering via a Hybrid Breeding Cooperative Whale Optimization Algorithm](https://doi.org/10.3390/a19010044)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**.  
    *Algorithms*, 19(1): 44, 2026.
 
 
-7. **[Federated Multi-Label Feature Selection via Anchor-Guided Frequency-Domain Optimization Algorithm](https://doi.org/10.3390/a19100828)**  
+7. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Federated Multi-Label Feature Selection via Anchor-Guided Frequency-Domain Optimization Algorithm](https://doi.org/10.3390/a19100828)**  
    Yuxue Hu, Yawen Yan, Li Zhao, Zhiwei Ye, Zhuo Luo, **Songsong Zhang**, Ting Cai.  
    *Algorithms*, 19(10): 828, 2026.
 
@@ -122,13 +126,13 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 ### 2025
 
 
-8. **[HBOFFS: Hybrid breeding optimization algorithm inspired federated feature selection for intrusion detection in IIoT](https://doi.org/10.1016/j.knosys.2025.114419)**  
+8. <img src="./assets/venue-kbs.svg" alt="Knowledge-Based Systems" height="22"> **[HBOFFS: Hybrid breeding optimization algorithm inspired federated feature selection for intrusion detection in IIoT](https://doi.org/10.1016/j.knosys.2025.114419)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Ting Cai, Mingwu Zhang, Mingwei Wang, Jixin Zhang, Mengya Lei.  
    *Knowledge-Based Systems*, 329: 114419, 2025.  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
-9. **[A Bio-Inspired Adaptive Probability IVYPSO Algorithm with Adaptive Strategy for Backpropagation Neural Network Optimization in Predicting High-Performance Concrete Strength](https://doi.org/10.3390/biomimetics10080515)**  
+9. <img src="./assets/venue-biomimetics.svg" alt="Biomimetics" height="22"> **[A Bio-Inspired Adaptive Probability IVYPSO Algorithm with Adaptive Strategy for Backpropagation Neural Network Optimization in Predicting High-Performance Concrete Strength](https://doi.org/10.3390/biomimetics10080515)**  
    Kaifan Zhang, Xiangyu Li, **Songsong Zhang**, Shuo Zhang.  
    *Biomimetics*, 10(8): 515, 2025.
 
@@ -136,13 +140,13 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 ### 2024
 
 
-10. **[Cooperative metaheuristic algorithm for global optimization and engineering problems inspired by heterosis theory](https://doi.org/10.1038/s41598-024-78761-0)**  
+10. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Cooperative metaheuristic algorithm for global optimization and engineering problems inspired by heterosis theory](https://doi.org/10.1038/s41598-024-78761-0)**  
    Ting Cai, **Songsong Zhang** †, Zhiwei Ye, Wen Zhou, Mingwei Wang, Qiyi He, Ziyuan Chen, Wanfang Bai.  
    *Scientific Reports*, 14(1): 28876, 2024.  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
-11. **[High-accuracy and high-throughput reactive lymphocyte identification using lightweight neural networks](https://doi.org/10.1016/j.bspc.2024.106722)**  
+11. <img src="./assets/venue-bspc.svg" alt="BSPC" height="22"> **[High-accuracy and high-throughput reactive lymphocyte identification using lightweight neural networks](https://doi.org/10.1016/j.bspc.2024.106722)**  
    Liye Mei, Shuangtong Jin, Tingting Huang, Haorang Peng, Wenqi Zha, Jing He, **Songsong Zhang**, Chuan Xu, Wei Yang, Hui Shen, Cheng Lei, Bei Xiong.  
    *Biomedical Signal Processing and Control*, 97: 106722, 2024.
 
@@ -252,5 +256,7 @@ I am committed to providing rigorous, constructive, and timely reviews, with att
 - **中国教育在线:** [湖北工业大学举办第十期“梧桐有约”校长午餐会](https://www.eol.cn/hubei/hubgd/202107/t20210713_2135665.shtml)
 
 ---
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" alt="Optimize, collaborate, discover" width="100%"></picture></p>
 
 <p align="center"><sub>Research interests: Data agents · Data mining · Multi-view and multi-label feature selection · Federated learning · Evolutionary computation<br>Last updated: December 4, 2026</sub></p>
