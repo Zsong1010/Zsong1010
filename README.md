@@ -115,6 +115,7 @@ Venue labels show CCF categories and 2025 CAS SCI large-category ranks.
 5. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Federated multi-label text feature selection via manifold-aware sparse modeling and cooperative grey wolf optimization](https://doi.org/10.1038/s41598-026-46223-4)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**, Kaiqi Wang.  
    *Scientific Reports*, 16(1): 11680, 2026.  
+   **CAS SCI Zone 3**  
    **Co-corresponding author.**
 
 
@@ -140,7 +141,8 @@ Venue labels show CCF categories and 2025 CAS SCI large-category ranks.
 
 9. <img src="./assets/venue-biomimetics.svg" alt="Biomimetics" height="22"> **[A Bio-Inspired Adaptive Probability IVYPSO Algorithm with Adaptive Strategy for Backpropagation Neural Network Optimization in Predicting High-Performance Concrete Strength](https://doi.org/10.3390/biomimetics10080515)**  
    Kaifan Zhang, Xiangyu Li, **Songsong Zhang**, Shuo Zhang.  
-   *Biomimetics*, 10(8): 515, 2025.
+   *Biomimetics*, 10(8): 515, 2025.  
+   **CAS SCI Zone 3**
 
 
 ### 2024
@@ -149,6 +151,7 @@ Venue labels show CCF categories and 2025 CAS SCI large-category ranks.
 10. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Cooperative metaheuristic algorithm for global optimization and engineering problems inspired by heterosis theory](https://doi.org/10.1038/s41598-024-78761-0)**  
    Ting Cai, **Songsong Zhang** †, Zhiwei Ye, Wen Zhou, Mingwei Wang, Qiyi He, Ziyuan Chen, Wanfang Bai.  
    *Scientific Reports*, 14(1): 28876, 2024.  
+   **CAS SCI Zone 3**  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
