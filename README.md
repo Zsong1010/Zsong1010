@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/research-banner.svg" alt="Intelligent agents. Collaborative data discovery. Songsong Zhang, Wuhan University." width="100%">
+  <img src="./assets/research-banner.svg?v=2" alt="Data Agents and Evolutionary Computation: connecting feature selection, federated learning, and data mining for intelligent discovery across distributed environments. Songsong Zhang, Wuhan University." width="100%">
 </p>
 
 <h1 align="center">Songsong Zhang · 张松松</h1>
@@ -34,11 +34,11 @@
 
 I am a **Ph.D. student at the School of Computer Science, Wuhan University**. I received my master's degree from the **School of Computer Science and Artificial Intelligence, Hubei University of Technology (HBUT)** in 2026.
 
-I work on intelligent agents and data analysis, connecting data mining with federated learning and evolutionary optimization. My research interests include:
+My research connects **data agents**, **data mining**, and **evolutionary computation** around a shared objective: **intelligent data discovery and analysis across distributed environments**. I pursue this objective through three complementary directions:
 
-- **Data agents** and **data mining**
-- **Multi-view and multi-label feature selection**
-- **Federated learning** and **evolutionary computation**
+- **Evolutionary computation for feature selection:** developing optimization methods to identify informative feature subsets in **multi-view and multi-label data**.
+- **Federated learning for collaborative data mining:** studying feature selection and analysis across data holders while keeping raw data local.
+- **Data agents for distributed data analysis:** exploring coordinated data access, **Text-to-SQL**, and analysis across autonomous databases.
 
 > **Top Ten Outstanding Graduating Postgraduate Students, Class of 2026, HBUT**  
 > 湖北工业大学2026届十佳毕业研究生 · [University profile](https://mp.weixin.qq.com/s/uwMf2Y8STV9u9uIM-73Dtw)
@@ -54,6 +54,8 @@ I work on intelligent agents and data analysis, connecting data mining with fede
 | 2019–2023 | Bachelor's degree, School of Computer Science | **Hubei University of Technology** |
 
 ## Research & Code
+
+**IMUFFS** and **CollabSQL** connect my research on **selecting informative features** with my interest in **coordinating data access and analysis**. IMUFFS studies evolutionary feature selection under federated learning; CollabSQL explores collaborative querying through data agents. Both address intelligent analysis of distributed data.
 
 ### [IMUFFS](https://github.com/Zsong1010/IMUFFS) — AAAI 2026
 

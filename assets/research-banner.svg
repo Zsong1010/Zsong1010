@@ -1,29 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
-<title id="title">Songsong Zhang — Intelligent agents and collaborative data discovery</title>
-<desc id="desc">A navy research banner with a network of distributed agents connected by teal and gold paths.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Songsong Zhang — Data Agents and Evolutionary Computation</title>
+<desc id="desc">Connecting feature selection, federated learning, and data mining for intelligent data discovery across distributed environments. A labeled network connects evolutionary computation, feature selection, federated learning, and data agents around data mining.</desc>
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071b2b"/><stop offset="1" stop-color="#102e43"/></linearGradient>
  <radialGradient id="glow"><stop stop-color="#1e9f9a" stop-opacity=".3"/><stop offset="1" stop-color="#1e9f9a" stop-opacity="0"/></radialGradient>
  <linearGradient id="line"><stop stop-color="#55d7cb"/><stop offset="1" stop-color="#e3ba75"/></linearGradient>
  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#83adbb" opacity=".15"/></pattern>
 </defs>
-<rect width="1280" height="320" rx="18" fill="url(#bg)"/>
-<rect width="1280" height="320" rx="18" fill="url(#dots)"/>
-<ellipse cx="1045" cy="160" rx="270" ry="230" fill="url(#glow)"/>
+<rect width="1280" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1280" height="360" rx="18" fill="url(#dots)"/>
+<ellipse cx="1045" cy="178" rx="275" ry="245" fill="url(#glow)"/>
 <path d="M56 40H98" stroke="#e3ba75" stroke-width="3"/>
 <text x="112" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3" fill="#9ebeca">SONGSONG ZHANG / RESEARCH</text>
-<g font-family="Segoe UI,Arial,sans-serif" font-weight="650" font-size="51" fill="#f4f7f9">
- <text x="56" y="122">Intelligent agents.</text>
- <text x="56" y="184">Collaborative data discovery.</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="650" font-size="52" fill="#f4f7f9">
+ <text x="56" y="119">Data Agents &amp;</text>
+ <text x="56" y="181">Evolutionary Computation</text>
 </g>
-<text x="58" y="234" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#a7c9d5">Data mining, federated learning, and evolutionary computation</text>
-<path d="M58 267H752" stroke="#345465"/>
-<text x="58" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#e3ba75">WUHAN UNIVERSITY</text>
-<text x="282" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#96b5c4">SCHOOL OF COMPUTER SCIENCE</text>
-<g stroke="#477e8d" fill="none" opacity=".65"><circle cx="1045" cy="157" r="110"/><circle cx="1045" cy="157" r="75" stroke-dasharray="4 10"/><path d="M875 267L1210 49M895 55L1201 268" opacity=".3"/></g>
-<g fill="none" stroke="url(#line)" stroke-width="2"><path d="M1045 157L944 98L1139 97L1045 157L1161 210L989 261L1045 157L910 207L944 98M910 207L989 261M1139 97L1161 210"/></g>
-<g fill="#102e43" stroke="#6dd6ce" stroke-width="2"><circle cx="944" cy="98" r="13"/><circle cx="1139" cy="97" r="13"/><circle cx="1161" cy="210" r="13"/><circle cx="910" cy="207" r="13"/><circle cx="989" cy="261" r="13"/></g>
-<circle cx="1045" cy="157" r="29" fill="#123d4a" stroke="#e3ba75" stroke-width="2"/>
-<circle cx="1045" cy="157" r="8" fill="#e3ba75"/>
-<g fill="#6dd6ce"><circle cx="944" cy="98" r="4"/><circle cx="1139" cy="97" r="4"/><circle cx="1161" cy="210" r="4"/><circle cx="910" cy="207" r="4"/><circle cx="989" cy="261" r="4"/></g>
+<text x="58" y="229" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#7ed9d1">Feature Selection &#215; Federated Learning &#215; Data Mining</text>
+<text x="58" y="265" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#a7c9d5">Intelligent data discovery across distributed environments</text>
+<path d="M58 304H768" stroke="#345465"/>
+<text x="58" y="332" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#e3ba75">WUHAN UNIVERSITY</text>
+<text x="282" y="332" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2" fill="#96b5c4">SCHOOL OF COMPUTER SCIENCE</text>
+<g fill="none" stroke="#477e8d" opacity=".45">
+ <ellipse cx="1045" cy="178" rx="147" ry="110"/>
+ <circle cx="1045" cy="178" r="78" stroke-dasharray="4 9"/>
+ <path d="M913 176L1045 78L1183 176L1045 279Z"/>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M1045 105V133M982 177H1000M1090 177H1111M1045 223V252"/>
+</g>
+<g fill="#113447" stroke="#4d9a9c" stroke-width="1.2">
+ <rect x="967" y="51" width="156" height="54" rx="12"/>
+ <rect x="846" y="150" width="136" height="54" rx="12"/>
+ <rect x="1111" y="150" width="145" height="54" rx="12"/>
+ <rect x="967" y="252" width="156" height="54" rx="12"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#d7ecee" letter-spacing=".6">
+ <text x="1045" y="74"><tspan x="1045">EVOLUTIONARY</tspan><tspan x="1045" dy="19">COMPUTATION</tspan></text>
+ <text x="914" y="173"><tspan x="914">FEATURE</tspan><tspan x="914" dy="19">SELECTION</tspan></text>
+ <text x="1183.5" y="173"><tspan x="1183.5">DATA</tspan><tspan x="1183.5" dy="19">AGENTS</tspan></text>
+ <text x="1045" y="275"><tspan x="1045">FEDERATED</tspan><tspan x="1045" dy="19">LEARNING</tspan></text>
+</g>
+<circle cx="1045" cy="178" r="45" fill="#123b49" stroke="#e3ba75" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="650" letter-spacing=".8" text-anchor="middle" fill="#f1cf98">
+ <text x="1045" y="174">DATA</text><text x="1045" y="193">MINING</text>
+</g>
 </svg>
