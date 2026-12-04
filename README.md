@@ -79,7 +79,7 @@ My research connects **data agents**, **data mining**, and **evolutionary comput
 
 My name is shown in **bold**. **†** denotes **advisor first author, student second author (导师一作、学生二作)**. Author order follows the published papers.
 
-<sub>Venue labels use the current CCF recommended directory and the 2025 CAS upgraded large-category edition (latest published edition). They describe the venue, not an individual paper. AAAI is a conference, so a CAS journal zone does not apply; “CCF not listed” means no CCF rank is assigned.</sub>
+Venue labels show CCF categories and 2025 CAS SCI large-category ranks.
 
 
 ### 2026
@@ -88,48 +88,44 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 1. <img src="./assets/venue-aaai.svg" alt="AAAI" height="22"> **[Incomplete Multi-View Unsupervised Federated Feature Selection via Cooperative Particle Swarm Optimization and Tensor-Aligned Learning](https://doi.org/10.1609/aaai.v40i33.40005)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Jun Shen, Ting Cai, Mingwei Wang, Jixin Zhang.  
    *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)*, 40(33): 27827–27835, 2026.  
-   <sub>CCF A · conference (CAS journal zone: not applicable)</sub>  
+   **CCF A**  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 2. <img src="./assets/venue-neurocomputing.svg" alt="Neurocomputing" height="22"> **[Federated multi-label feature selection via hybrid breeding optimization algorithm with manifold regularization and sparse constraints](https://doi.org/10.1016/j.neucom.2026.134018)**  
    **Songsong Zhang**, Zhiwei Ye, Ting Cai, Jun Shen, Wen Zhou, Qiyi He, Jixin Zhang, Mengya Lei.  
    *Neurocomputing*, 696: 134018, 2026.  
-   <sub>CCF C · CAS 2025: Zone 2</sub>  
+   **CCF C · CAS SCI Zone 2**  
    **First author.**
 
 
 3. <img src="./assets/venue-pattern-recognition.svg" alt="Pattern Recognition" height="22"> **[A cooperative hybrid breeding swarm intelligence algorithm for feature selection](https://doi.org/10.1016/j.patcog.2025.111901)**  
    Mengqing Mei, **Songsong Zhang** †, Zhiwei Ye, Mingwei Wang, Wen Zhou, Jia Yang, Jixin Zhang, Lingyu Yan, Jun Shen.  
    *Pattern Recognition*, 169: 111901, 2026.  
-   <sub>CCF B · CAS 2025: Zone 1, Top</sub>  
+   **CCF B · CAS SCI Zone 1 Top**  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 4. <img src="./assets/venue-cmc.svg" alt="CMC" height="22"> **[Federated Multi-Label Feature Selection via Dual-Layer Hybrid Breeding Cooperative Particle Swarm Optimization with Manifold and Sparsity Regularization](https://doi.org/10.32604/cmc.2025.068044)**  
    **Songsong Zhang**, Huazhong Jin, Zhiwei Ye, Jia Yang, Jixin Zhang, Dongfang Wu, Xiao Zheng, Dingfeng Song.  
    *Computers, Materials & Continua*, 86(1): 1–19, 2026.  
-   <sub>CCF not listed · CAS 2025: Zone 4</sub>  
    **First author.**
 
 
 5. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Federated multi-label text feature selection via manifold-aware sparse modeling and cooperative grey wolf optimization](https://doi.org/10.1038/s41598-026-46223-4)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**, Kaiqi Wang.  
    *Scientific Reports*, 16(1): 11680, 2026.  
-   <sub>CCF not listed · CAS 2025: Zone 3</sub>  
    **Co-corresponding author.**
 
 
 6. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Unsupervised Text Feature Selection for Clustering via a Hybrid Breeding Cooperative Whale Optimization Algorithm](https://doi.org/10.3390/a19010044)**  
    Yufeng Zheng, Zhiwei Ye, **Songsong Zhang**.  
-   *Algorithms*, 19(1): 44, 2026.  
-   <sub>CCF not listed · CAS 2025: Zone 4</sub>
+   *Algorithms*, 19(1): 44, 2026.
 
 
 7. <img src="./assets/venue-algorithms.svg" alt="Algorithms" height="22"> **[Federated Multi-Label Feature Selection via Anchor-Guided Frequency-Domain Optimization Algorithm](https://doi.org/10.3390/a19100828)**  
    Yuxue Hu, Yawen Yan, Li Zhao, Zhiwei Ye, Zhuo Luo, **Songsong Zhang**, Ting Cai.  
-   *Algorithms*, 19(10): 828, 2026.  
-   <sub>CCF not listed · CAS 2025: Zone 4</sub>
+   *Algorithms*, 19(10): 828, 2026.
 
 
 ### 2025
@@ -138,14 +134,13 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 8. <img src="./assets/venue-kbs.svg" alt="Knowledge-Based Systems" height="22"> **[HBOFFS: Hybrid breeding optimization algorithm inspired federated feature selection for intrusion detection in IIoT](https://doi.org/10.1016/j.knosys.2025.114419)**  
    Zhiwei Ye, **Songsong Zhang** †, Wen Zhou, Libing Wu, Ting Cai, Mingwu Zhang, Mingwei Wang, Jixin Zhang, Mengya Lei.  
    *Knowledge-Based Systems*, 329: 114419, 2025.  
-   <sub>CCF C · CAS 2025: Zone 1, Top</sub>  
+   **CCF C · CAS SCI Zone 1 Top**  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 9. <img src="./assets/venue-biomimetics.svg" alt="Biomimetics" height="22"> **[A Bio-Inspired Adaptive Probability IVYPSO Algorithm with Adaptive Strategy for Backpropagation Neural Network Optimization in Predicting High-Performance Concrete Strength](https://doi.org/10.3390/biomimetics10080515)**  
    Kaifan Zhang, Xiangyu Li, **Songsong Zhang**, Shuo Zhang.  
-   *Biomimetics*, 10(8): 515, 2025.  
-   <sub>CCF not listed · CAS 2025: Zone 3</sub>
+   *Biomimetics*, 10(8): 515, 2025.
 
 
 ### 2024
@@ -154,14 +149,13 @@ My name is shown in **bold**. **†** denotes **advisor first author, student se
 10. <img src="./assets/venue-scientific-reports.svg" alt="Scientific Reports" height="22"> **[Cooperative metaheuristic algorithm for global optimization and engineering problems inspired by heterosis theory](https://doi.org/10.1038/s41598-024-78761-0)**  
    Ting Cai, **Songsong Zhang** †, Zhiwei Ye, Wen Zhou, Mingwei Wang, Qiyi He, Ziyuan Chen, Wanfang Bai.  
    *Scientific Reports*, 14(1): 28876, 2024.  
-   <sub>CCF not listed · CAS 2025: Zone 3</sub>  
    **† 导师一作、学生二作 · Advisor first author, student second author.**
 
 
 11. <img src="./assets/venue-bspc.svg" alt="BSPC" height="22"> **[High-accuracy and high-throughput reactive lymphocyte identification using lightweight neural networks](https://doi.org/10.1016/j.bspc.2024.106722)**  
    Liye Mei, Shuangtong Jin, Tingting Huang, Haorang Peng, Wenqi Zha, Jing He, **Songsong Zhang**, Chuan Xu, Wei Yang, Hui Shen, Cheng Lei, Bei Xiong.  
    *Biomedical Signal Processing and Control*, 97: 106722, 2024.  
-   <sub>CCF not listed · CAS 2025: Zone 2</sub>
+   **CAS SCI Zone 2**
 
 
 ## Academic Service
