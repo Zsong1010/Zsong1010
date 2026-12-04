@@ -189,6 +189,8 @@ I participated in **two projects funded by the National Natural Science Foundati
 
 | Year / Period | Award | Competition |
 | :--- | :--- | :--- |
+| **2026** | **Provincial First Prize · 省级一等奖** | **“Challenge Cup” Competition (“挑战杯”竞赛)** |
+| **2026** | **National Third Prize · 国家级三等奖** | **“Challenge Cup” Competition (“挑战杯”竞赛)** |
 | **2024** | **National Second Prize · 国家级二等奖** | 5th MathorCup Mathematical Application Challenge — Big Data Competition, Graduate Division (第五届 MathorCup 数学应用挑战赛大数据竞赛研究生组); team leader |
 | **2024** | **National Third Prize · 国家级三等奖** | 21st China Postgraduate Mathematical Contest in Modeling, “Huawei Cup” (“华为杯”第二十一届中国研究生数学建模竞赛); team member |
 | **2024** | **Provincial Silver Award · 湖北省银奖** | 13th Hubei “Challenge Cup” College Student Entrepreneurship Plan Competition (第十三届“挑战杯”湖北省大学生创业计划竞赛); team member |
@@ -245,6 +247,7 @@ I am committed to providing rigorous, constructive, and timely reviews, with att
 - **武汉计算机软件工程学会:** [武汉计算机软件工程学会2025年度优秀硕士研究生风采展示（二）](https://mp.weixin.qq.com/s/A4e7oBEH9-e8Tba9xh3uJQ)
 - **计算风云:** [计算机学院2023级新生开学典礼暨大学生涯启航会圆满举行](https://mp.weixin.qq.com/s/rIDomX_jm8R5G2C4QhJ2OA)
 - **湖北工业大学研究生:** [学校2025年研究生创新论坛暨“十大学术新星”评审会圆满举行](https://mp.weixin.qq.com/s/7TQk7BuYNSzrQe8Q7bqyfw)
+- **中国教育在线:** [湖北工业大学举办第十期“梧桐有约”校长午餐会](https://www.eol.cn/hubei/hubgd/202107/t20210713_2135665.shtml)
 
 ---
 
