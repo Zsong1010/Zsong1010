@@ -30,7 +30,7 @@
 
 ## About Me
 
-<img align="right" src="./assets/portrait.jpg" alt="Portrait of Songsong Zhang" width="164">
+<img align="right" src="./assets/portrait-formal.jpg?v=2" alt="Portrait of Songsong Zhang" width="164">
 
 I am a **Ph.D. student at the School of Computer Science, Wuhan University**. I received my master's degree from the **School of Computer Science and Artificial Intelligence, Hubei University of Technology (HBUT)** in 2026.
 
