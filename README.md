@@ -168,7 +168,7 @@ Venue labels show CCF categories and 2025 CAS SCI large-category ranks.
 | Conference | Role |
 | :--- | :--- |
 | **AAAI 2027** | **Program Committee Member and Reviewer** |
-| **CPNCS 2026** | **Area Chair** |
+| **CPNCS 2026** | **Area Chair** · [View certificate (PDF)](./assets/cpncs-2026-certificate.pdf) |
 
 ### Journal Peer Review
 
